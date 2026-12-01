@@ -1,0 +1,12 @@
+Topico,Explicacao,Exemplos
+1 - introducao,"Pandas e uma biblioteca utilizada para leitura, manipulacao e analise, que organiza os dados em DataFrames.",import pandas as pd
+2 - estutura de dados,"Sua estrutura em DataFrames e organizada em linhas e colunas, armazenada na memoria RAM","df = pd.DataFrame({'Nome': ['Ana', 'Joao']})"
+3 - leitura de arquivos,"Pandas permite ler arquivos CSV, Excel, JSON, Parquet e bancos de dados SQL","df = pd.read_csv(""dados.csv"")
+df = pd.read_excel(""dados.xlsx"")"
+4 - manipulacao de dados,"E possivel filtrar dados, transformar valores e realizar operacoes sobre as colunas de um DataFrame","df_filtrado = df[df[""Valor""]>0]"
+5 - analise de dados,O processamento por blocos permite analisar arquivos grandes sem carregar todos os dados na memoria ao mesmo tempo,"for chunk in pd.read_csv(""dados.csv"", chunksize=1000):
+print(chunk)"
+6 - tratamento de dados,Pandas permite identificar valores ausentes e tratar linhas inconsistentes durante a leitura dos arquivos,"for chunk in pd.read_csv(""dados.csv"", chunksize=1000):
+print(chunk)"
+7 - exportacao,"Os dados podem ser exportados para diferentes formatos, como CSV, Excel, JSON e Parquet","df.to_csv(""dados.csv"", index=False)"
+8 - conclusao,"Pandas facilita a organizacao, manipulacao e analise de dados, inclusive em arquivos grandes","df.info(memory_usage=""deep"")"
